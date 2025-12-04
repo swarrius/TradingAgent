@@ -1,0 +1,37 @@
+{
+  "markets": {
+    "USA": {
+      "symbol": "SPY",
+      "name": "S&P 500 ETF",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "source": "Yahoo Finance"
+    },
+    "EUROPE": {
+      "symbol": "FEZ",
+      "name": "Euro Stoxx 50 ETF",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "source": "Yahoo Finance"
+    },
+    "JAPAN": {
+      "symbol": "EWJ",
+      "name": "iShares MSCI Japan ETF",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "source": "Yahoo Finance"
+    }
+  },
+  "api_config": {
+    "yahoo_finance": {
+      "base_url": "https://query1.finance.yahoo.com/v8/finance/chart/",
+      "rate_limit": "2000 requests/hour",
+      "cost": "Free"
+    },
+    "alpha_vantage": {
+      "base_url": "https://www.alphavantage.co/query",
+      "rate_limit": "25 requests/day (free tier)",
+      "cost": "Free tier available"
+    }
+  }
+}

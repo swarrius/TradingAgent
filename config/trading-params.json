@@ -1,0 +1,27 @@
+{
+  "initial_capital": 1000,
+  "currency": "EUR",
+  "risk_management": {
+    "max_position_size_percent": 10,
+    "stop_loss_percent": 5,
+    "take_profit_percent": 15,
+    "max_portfolio_allocation_percent": 70
+  },
+  "diversification": {
+    "min_regions": 2,
+    "target_regions": 3,
+    "rebalance_threshold_percent": 20
+  },
+  "trading_schedule": {
+    "frequency": "daily",
+    "time_utc": "09:00",
+    "timezone": "UTC",
+    "skip_weekends": true
+  },
+  "agent_parameters": {
+    "model": "anthropic.claude-3-5-sonnet-20241022-v2:0",
+    "temperature": 0.7,
+    "max_tokens": 2048,
+    "decision_confidence_threshold": 0.7
+  }
+}
